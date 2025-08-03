@@ -1,0 +1,281 @@
+/* ]
+
+font montserrat:
+
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+
+*/
+
+body
+{
+    margin: 0;
+}
+
+html
+{
+    font-family: "Montserrat", sans-serif;
+}
+
+h1
+{
+    font-weight: 700;
+    font-size: 2.25rem;
+    color: #FFF;
+}
+
+h2
+{
+    color: #FFF;
+}
+
+a{
+    color: #FFF;
+}
+
+ul
+{
+    margin: 0;
+    padding: 0;
+}
+
+li
+{
+    list-style: none;
+    font-weight: 600;
+    line-height: 30px;
+    color: #616161;
+}
+
+header
+{   
+    margin-bottom: 2rem;
+    height: 4.375rem;
+    background-color: #02A28F;
+    display: flex;
+    align-items: center;
+    padding: 0  0 0 9.75rem;
+}
+
+#box-main
+{
+    display: flex;
+    flex-direction: row;
+    padding: 0 9.75rem 0 9.75rem;
+}
+
+main{
+    width: 46.5rem;
+}
+
+#box-background-image
+{
+    margin-bottom: 2.5rem;
+    height: 24.75rem;
+    width: 46.5rem;
+    border-radius: 0.625rem;
+}
+
+#box-background-image > img
+{
+    margin-left: -1.1rem;
+}
+
+
+#box-postsRecents-title
+{
+    margin-bottom: 1.25rem;
+    padding: 0 1.5rem 0 1.5rem;
+    border-radius: 0.5rem;
+    background-color: #02A28F;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+    #box-postsRecents-title h2{
+        margin: 0;
+    }
+
+#box-grid-cards
+{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1rem;
+    width: 100%;
+    justify-self:center;
+}
+
+#box-grid-cards .cards
+{
+    background-color: #F9F9F9;
+    border-radius: 1rem;
+    height: 27rem;                                          
+    width: 23.5rem;
+}
+
+    .cards > div > img
+    {
+        width: 23.5rem;
+        height: 11.9375rem;
+    }
+
+    .cards > div > h2
+    {
+        font-size: 1.25rem;
+        font-weight: bold;
+        color: #000;
+    }
+
+    .cards .paragraf-persian-green
+    {
+        font-size: 0.875rem;
+        color: #02A28F;
+    }
+
+    .cards .paragraf-by-name-data-cards
+    {
+        font-size: 0.875rem;
+        color: #616161;
+    }
+
+    .cards .paragraf-name-description-cards
+    {
+        font-size: 0.875rem;
+    }
+
+    .cards .padding-description-cards
+    {
+        padding: 0 1.5rem 1.5rem 1.5rem;
+    }
+
+/* ASIDE */
+aside
+{
+    width: 100%;
+    margin-left: 2rem;
+}
+
+.box-aside-persian-green
+{
+    background-color: #02A28F;
+    height: 3rem;
+    width: 100%;
+    border-radius: 0.625rem;
+    display: flex;
+    align-items: center;
+    padding: 0 0 0 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.grid-aside-posts-populares
+{
+    margin-bottom: 1.6rem;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.aside-cards
+{
+    display: flex;
+    height: 5.3rem;
+    width: 100%;
+    border-radius: 0.625rem;
+    font-size: 0.875rem;
+    padding: 1rem 0 0 1rem;
+    background-color: #F9F9F9;
+}
+
+    .aside-cards > img
+    {
+        height: 4.375rem;
+    }
+
+    .aside-cards > div > p
+    {
+        font-size: 0.75rem;
+    }
+    .aside-cards .margin-left-aside-h3
+    {
+        margin-left: 1rem;
+    }
+    .aside-cards .margin-left-aside-h3 > h3:first-child
+    {
+        margin: 0;
+    }
+
+#box-flex-aside-list
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* FOOTER */
+footer
+{
+    margin-top: 80px;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    background-color: #02A28F;
+}
+
+/* MOBILE */
+@media only screen and (max-width: 767px)
+{
+
+header
+    {   
+        margin-bottom: 2rem;
+        width: 100%;
+        height: 4.375rem;
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        padding: 0;
+    }
+
+main
+    {
+        width: 100vw;
+    }
+
+#box-main
+    {
+        display: flex;
+        flex-direction: column;
+        padding: 0 ;
+        width: 100vw;
+    }
+
+#box-grid-cards
+    {
+        display: grid;
+        grid-template-columns: 1fr;
+        row-gap: 1rem;
+        width: 100%;
+        justify-self:center;
+    }
+
+    #box-grid-cards .cards
+        {
+            background-color: #F9F9F9;
+            border-radius: 1rem;
+            height: 27rem;                                          
+            width: 100vw;
+            padding: 0 0.5rem 0 0;
+        }
+    .cards > div > img
+    {
+        width: 368px;
+        height: 191px;
+    }
+
+}
+
